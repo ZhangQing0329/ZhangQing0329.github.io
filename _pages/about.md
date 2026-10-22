@@ -182,6 +182,18 @@ Asia Conference on Computer Vision (<em>ACCV</em>), 2026<br>
 </div>
 </div> 
 
+<div style="display:flex; margin-bottom: 20px; height:140px;">
+<div style="flex:1;padding-right:1px"> 
+</div>
+<div style="flex:500; padding-left:10px; border-left:4px solid rgba(139, 28, 136, 1)"> 
+<strong>From Synergistic Prompts to Active Focus: Unleashing SAM for Weakly-Supervised Camouflaged Object Detection</strong><br>
+Tong Chang <strong>Qing Zhang*</strong>, Xiaowei Chen<br>
+Multimedia Modelling (<em>MMM</em>), 2026<br> 
+[<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-C</strong>
+</span>]   
+</div>
+</div> 
+
 <div style="display:flex; margin-bottom: 20px; height:120px;">
 <div style="flex:1;padding-right:1px"> 
 </div>
