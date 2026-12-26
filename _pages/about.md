@@ -176,9 +176,9 @@ The Chinese Conference on Pattern Recognition and Computer Vision (<em>PRCV</em>
 <div style="flex:500; padding-left:10px; border-left:4px solid rgba(139, 28, 136, 1)"> 
 <strong>UBMNet: Uncertainty-driven bidirectional Mamba Network for Infrared Small Target Detection</strong><br>
 Yan Li, Luyang Tian, <strong>Qing Zhang</strong>, Xiaowei Chen*, Qiao Ye<br>
-Asia Conference on Computer Vision (<em>ACCV</em>), 2026<br> 
+Asia Conference on Computer Vision (<em>ACCV</em>), 2026: 4435-4451<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-C</strong>
-</span>]   
+</span>] [<a href="https://openaccess.thecvf.com/content/ACCV2026/papers/Li_UBMNet_Uncertainty-driven_Bidirectional_Mamba_Network_for_Infrared_Small_Target_Detection_ACCV_2026_paper.pdf" target="_blank">PDF</a>]  
 </div>
 </div> 
 
@@ -200,9 +200,9 @@ Multimedia Modelling (<em>MMM</em>), 2026<br>
 <div style="flex:500; padding-left:10px; border-left:4px solid rgba(139, 28, 136, 1)"> 
 <strong>FreeCOD: Finding Camouflaged Objects without Task-Specific Learning</strong><br>
 Minghao Sun, <strong>Qing Zhang*</strong>, Zeming Liu, Xiaowei Chen*<br>
-Asia Conference on Computer Vision (<em>ACCV</em>), 2026<br> 
+Asia Conference on Computer Vision (<em>ACCV</em>), 2026: 4974-4990<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-C</strong>
-</span>]   
+</span>] [<a href="https://openaccess.thecvf.com/content/ACCV2026/papers/Sun_FreeCOD_Finding_Camouflaged_Objects_without_Task-Specific_Learning_ACCV_2026_paper.pdf" target="_blank">PDF</a>]  
 </div>
 </div> 
 
