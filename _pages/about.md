@@ -96,7 +96,7 @@ IEEE International Conference on Multimedia & Expo (<em>ICME</em>), 2026<br>
 </div>
 </div> 
 
-<div style="display:flex; margin-bottom: 20px; height:140px;">
+<div style="display:flex; margin-bottom: 20px; height:130px;">
 <div style="flex:1;padding-right:1px"> 
 </div>
 <div style="flex:500; padding-left:10px; border-left:4px solid rgba(139, 28, 136, 1)"> 
