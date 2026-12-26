@@ -214,7 +214,7 @@ Asia Conference on Computer Vision (<em>ACCV</em>), 2026: 4974-4990<br>
 Xinyi Zhao, <strong>Qing Zhang*</strong>, Yali Dai<br>
 ACM Multimedia Asia (<em>MMAsia</em>), 2026<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-C</strong>
-</span>]   
+</span>] [<a href="https://dl.acm.org/doi/epdf/10.1145/3862739.3863332" target="_blank">PDF</a>]    
 </div>
 </div> 
 
