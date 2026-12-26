@@ -218,7 +218,7 @@ ACM Multimedia Asia (<em>MMAsia</em>), 2026<br>
 </div>
 </div> 
 
-<div style="display:flex; margin-bottom: 20px; height:120px;">
+<div style="display:flex; margin-bottom: 20px; height:140px;">
 <div style="flex:1;padding-right:1px"> 
 </div>
 <div style="flex:500; padding-left:10px; border-left:4px solid rgba(139, 28, 136, 1)"> 
@@ -226,7 +226,7 @@ ACM Multimedia Asia (<em>MMAsia</em>), 2026<br>
 Xinyi Zhao, <strong>Qing Zhang*</strong><br>
 ACM Multimedia Asia (<em>MMAsia</em>), 2026<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-C</strong>
-</span>]   
+</span>] [<a href="https://dl.acm.org/doi/epdf/10.1145/3862739.3863227" target="_blank">PDF</a>]       
 </div>
 </div> 
 
@@ -238,7 +238,7 @@ ACM Multimedia Asia (<em>MMAsia</em>), 2026<br>
 Yan Li, <strong>Qing Zhang*</strong>, Xiaowei Chen, Luyang Tian, Xinyi Zhao<br>
 ACM Multimedia Asia (<em>MMAsia</em>), 2026<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-C</strong>
-</span>]   
+</span>] [<a href="https://dl.acm.org/doi/epdf/10.1145/3862739.3863280" target="_blank">PDF</a>]        
 </div>
 </div> 
 
