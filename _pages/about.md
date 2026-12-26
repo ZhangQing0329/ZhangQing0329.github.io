@@ -92,7 +92,7 @@ IEEE Transactions on Consumer Electronics (<em>TCE</em>), 2026<br>
 Tong Chang, <strong>Qing Zhang*</strong>, Xueqin Zhang, Ziyi Guo, Huiying Qiao<br>
 IEEE International Conference on Multimedia & Expo (<em>ICME</em>), 2026<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-B</strong>
-</span>] [<a href="https://github.com/ct1204/UCOD-P2P" target="_blank">Code</a>]         
+</span>] [<a href="https://github.com/ct1204/UCOD-P2P" target="_blank">Code</a>] [<a href="https://ieeexplore.ieee.org/abstract/document/11791789" target="_blank">PDF</a>]           
 </div>
 </div> 
 
@@ -104,7 +104,7 @@ IEEE International Conference on Multimedia & Expo (<em>ICME</em>), 2026<br>
 Xinyi Zhao, <strong>Qing Zhang*</strong>, Yanjiao Shi<br>
 IEEE International Conference on Multimedia & Expo (<em>ICME</em>), 2026<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-B</strong>
-</span>]    
+</span>] [<a href="https://ieeexplore.ieee.org/document/11791994/" target="_blank">PDF</a>]        
 </div>
 </div> 
 
@@ -116,7 +116,7 @@ IEEE International Conference on Multimedia & Expo (<em>ICME</em>), 2026<br>
 Xinglin Han, <strong>Qing Zhang*</strong>, Luyang Tian, Shenhua Zhong<br>
 IEEE International Conference on Multimedia & Expo (<em>ICME</em>), 2026<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-B</strong>
-</span>] [<a href="https://github.com/hxl-2000/SR-SAM" target="_blank">Code</a>]            
+</span>] [<a href="https://github.com/hxl-2000/SR-SAM" target="_blank">Code</a>] [<a href="https://ieeexplore.ieee.org/document/11791703" target="_blank">PDF</a>]                  
 </div>
 </div> 
 
@@ -250,7 +250,7 @@ ACM Multimedia Asia (<em>MMAsia</em>), 2026<br>
 Tong Sun, Yanjiao Shi*, <strong>Qing Zhang</strong><br>
 IEEE International Conference on Multimedia & Expo (<em>ICME</em>), 2026<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-B</strong>
-</span>]            
+</span>] [<a href="https://ieeexplore.ieee.org/document/11791991" target="_blank">PDF</a>]              
 </div>
 </div> 
 
@@ -262,7 +262,7 @@ IEEE International Conference on Multimedia & Expo (<em>ICME</em>), 2026<br>
 Runtian Cao, Yanjiao Shi*, <strong>Qing Zhang</strong><br>
 IEEE International Conference on Multimedia & Expo (<em>ICME</em>), 2026<br> 
 [<span style="color:rgba(144, 55, 73, 1); font-weight: bold;"><strong>CCF-B</strong>
-</span>]            
+</span>] [<a href="https://ieeexplore.ieee.org/document/11791557/" target="_blank">PDF</a>]             
 </div>
 </div> 
 
